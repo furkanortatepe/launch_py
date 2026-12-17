@@ -1,0 +1,9 @@
+/kt1/daire_param:
+  ros__parameters:
+    hiz: 2.0
+    acisal_hiz: 1.2
+
+/kt2/daire_param:
+  ros__parameters:
+    hiz: 1.2
+    acisal_hiz: -1.5

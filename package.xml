@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>launch_py</name>
+  <version>0.0.1</version>
+  <description>Iki kaplumbagayi farkli namespace (kt1, kt2), YAML parametreleri ve komut satiri argumanlari (hiz1, hiz2) ile baslatan ROS 2 launch paketi</description>
+  <maintainer email="furkanortatepe31@gmail.com">Furkan Ortatepe</maintainer>
+  <license>MIT</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>turtlesim</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
